@@ -1,0 +1,39 @@
+THE SPIRIT OF CRICKET A Poem for Learning LangChain Document Loaders
+
+The morning sun climbs over the ground, A quiet field, a cheering crowd.
+The pitch is ready, the players arrive, With dreams of a hundred and
+hopes alive.
+
+The bowler runs with measured pace, The batter watches, calm in place. A
+swinging ball, a careful guide, A crisp straight drive rolls far and
+wide.
+
+The scoreboard counts each run we make, Each single, boundary, chance we
+take. A wicket falls; the crowd grows still, Then cheers return with
+renewed will.
+
+The keeper waits behind the stumps, The fielder runs and quickly jumps.
+A catch is held, the innings turns, And every player something learns.
+
+In Test matches, patience wins, In T20, every moment spins. In one-day
+games, the balance stays Between bold strokes and steady plays.
+
+The captain plans, the team must trust, In skill and effort, fair and
+just. Through rain or shine, through loss or fame, Good sportsmanship
+outlasts the game.
+
+So read the score and learn the art, Of teamwork, courage, mind, and
+heart. For cricket teaches, ball by ball: Stand up, play fair, and give
+your all.
+
+NOTES FOR DOCUMENT-LOADER PRACTICE
+
+Document title: The Spirit of Cricket Topic: Cricket, teamwork,
+sportsmanship, and match formats Suggested metadata: source:
+cricket_poem.txt subject: Cricket content_type: Poetry language: English
+
+Use this file to practise: - Loading a plain text file with LangChain’s
+TextLoader. - Inspecting the returned Document objects. - Reading
+page_content and metadata. - Splitting the poem into chunks with a text
+splitter. - Comparing chunk sizes and overlaps. - Passing the resulting
+documents into a vector store or retrieval pipeline.
